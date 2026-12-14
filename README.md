@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
+- Họ và tên: Nguyễn Huy Tân
+- Mã học viên: 2A202603925
 - Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · giữ chân tuần 4, đang 34% ở Đợt 2 và 20% ở Đợt 3 (đợt sau chiến dịch quảng cáo lớn), dưới ngưỡng đỏ 53%: ĐỎ.
+- Luật chạy đầu tiên: Luật 1, vì L2 dưới 53% ở 2 đợt liên tiếp (34%, 20%), mỗi đợt đủ ≥ 100 người trả tiền: dừng tăng ngân sách quảng cáo, gọi 15 người đã ngừng dùng, sửa bước kẹt trong 2 tuần.
+- Tôi sẽ KHÔNG: đổ thêm quảng cáo hay giảm giá gói 99.000đ để bù người mới, vì đợt mua bằng quảng cáo lớn giữ chân tệ nhất (20% ở tuần 4).
